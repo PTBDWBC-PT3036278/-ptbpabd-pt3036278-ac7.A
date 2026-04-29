@@ -37,7 +37,7 @@ AS
         t.grade = @grade_param;
     
     
-/*Questão 2 - Procedimento para filtrar com base no conceito do parâmetro de entrada*/
+/*Questão 2 - Função para retornar Instrutor com base no nome no parâmetro de entrada*/
     
 CREATE FUNCTION dbo.return_instructor_location (@instructor_name VARCHAR(50))
 RETURNS TABLE  
